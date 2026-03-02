@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MXene Electrostatic Atlas (Template)</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>MXene Electrostatic Atlas</h1>
+    <p class="subtitle">A reproducible descriptor framework + interactive explorer (GitHub Pages-ready)</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>What this is</h2>
+      <p>
+        This repository template provides (1) a descriptor taxonomy + dataset schema (CSV/JSON),
+        (2) scripts to extract electrostatic descriptors from DFT outputs (e.g., VASP LOCPOT + OUTCAR),
+        and (3) an interactive browser for filtering MXenes and visualizing planar electrostatic potential profiles V(z).
+      </p>
+      <p class="warning">
+        The dataset currently bundled on this site is <strong>synthetic example data</strong> for testing the pipeline.
+        Replace it with your computed dataset before claiming scientific results.
+      </p>
+    </section>
+
+    <section class="card grid2">
+      <div>
+        <h2>Explore</h2>
+        <p>Open the interactive explorer to filter materials and inspect electrostatic descriptors.</p>
+        <p><a class="button" href="explorer.html">Open Explorer</a></p>
+      </div>
+      <div>
+        <h2>Download example data</h2>
+        <ul>
+          <li><a href="data/mxene_descriptors_example.csv" download>mxene_descriptors_example.csv</a></li>
+          <li><a href="data/mxene_descriptors_example.json" download>mxene_descriptors_example.json</a></li>
+          <li><a href="data/mxene_materials_example.csv" download>mxene_materials_example.csv</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How to publish this on GitHub Pages</h2>
+      <ol>
+        <li>Put this <code>docs/</code> folder at the repository root (or keep it as-is in <code>website/docs</code> and move it later).</li>
+        <li>On GitHub: <em>Settings → Pages → Build and deployment</em>, choose <strong>Deploy from a branch</strong>.</li>
+        <li>Select branch <strong>main</strong> and folder <strong>/docs</strong>.</li>
+        <li>Commit your real dataset into <code>docs/data/</code>, then refresh the site.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>MXene Electrostatic Atlas template • Built for reproducible, descriptor-driven MXene interface science</p>
+  </footer>
+</body>
+</html>

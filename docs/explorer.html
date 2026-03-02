@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MXene Explorer</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>MXene Explorer</h1>
+    <p class="subtitle">Filter materials • Inspect descriptors • Plot V(z)</p>
+    <p><a href="index.html">← Back to Home</a></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Filters</h2>
+      <div class="grid3">
+        <div>
+          <label>M element</label>
+          <select id="filterM"></select>
+        </div>
+        <div>
+          <label>Family</label>
+          <select id="filterFamily"></select>
+        </div>
+        <div>
+          <label>Termination (top)</label>
+          <select id="filterTerm"></select>
+        </div>
+      </div>
+      <div style="margin-top:12px;">
+        <label>Text search</label>
+        <input id="searchBox" type="text" placeholder="Search material_id or formula..." style="width:100%; padding:8px;">
+      </div>
+      <p class="note">
+        Click a row to open the material details and V(z) profile.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Scatter: surface field strength vs work function</h2>
+      <div id="scatter" style="height:380px;"></div>
+    </section>
+
+    <section class="card">
+      <h2>Materials</h2>
+      <div class="table-wrap">
+        <table id="mxTable">
+          <thead>
+            <tr>
+              <th>material_id</th>
+              <th>formula</th>
+              <th>family</th>
+              <th>M</th>
+              <th>termination_top</th>
+              <th>work_function_eV</th>
+              <th>surface_field_strength_V_perA</th>
+              <th>esp_surface_rms_eV</th>
+              <th>polymer_stabilization_score</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="detailCard" style="display:none;">
+      <h2>Material details</h2>
+      <div id="detailBox" class="detail-box"></div>
+      <h3>Planar electrostatic potential V(z)</h3>
+      <div id="vzPlot" style="height:380px;"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Example data only • Replace <code>docs/data/</code> with your computed dataset</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

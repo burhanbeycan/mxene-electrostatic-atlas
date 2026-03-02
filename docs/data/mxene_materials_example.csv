@@ -1,0 +1,13 @@
+material_id,mxene_formula,family,M_element,X_element,n_layers,termination_top,termination_bottom,termination_total_coverage,slab_layers,vacuum_A,notes
+MX-M3X2-Ti3C2-TO100_BO100,Ti3C2,M3X2,Ti,C,2,O100,O100,1.0,3,20.0,synthetic example record
+MX-M3X2-Ti3C2-TOH100_BOH100,Ti3C2,M3X2,Ti,C,2,OH100,OH100,1.0,3,20.0,synthetic example record
+MX-M3X2-Ti3C2-TF100_BF100,Ti3C2,M3X2,Ti,C,2,F100,F100,1.0,3,20.0,synthetic example record
+MX-M3X2-Ti3C2-TO50F50_BO50F50,Ti3C2,M3X2,Ti,C,2,O50F50,O50F50,1.0,3,20.0,synthetic example record
+MX-M2X-V2C-TO100_BO100,V2C,M2X,V,C,1,O100,O100,1.0,3,20.0,synthetic example record
+MX-M2X-V2C-TOH100_BOH100,V2C,M2X,V,C,1,OH100,OH100,1.0,3,20.0,synthetic example record
+MX-M2X-V2C-TF100_BF100,V2C,M2X,V,C,1,F100,F100,1.0,3,20.0,synthetic example record
+MX-M2X-Nb2C-TO100_BO100,Nb2C,M2X,Nb,C,1,O100,O100,1.0,3,20.0,synthetic example record
+MX-M2X-Nb2C-TOH100_BOH100,Nb2C,M2X,Nb,C,1,OH100,OH100,1.0,3,20.0,synthetic example record
+MX-M2X-Mo2C-TO100_BO100,Mo2C,M2X,Mo,C,1,O100,O100,1.0,3,20.0,synthetic example record
+MX-M2X-Ti2C-TO100_BO100,Ti2C,M2X,Ti,C,1,O100,O100,1.0,3,20.0,synthetic example record
+MX-M2X-Ti2C-TOH100_BOH100,Ti2C,M2X,Ti,C,1,OH100,OH100,1.0,3,20.0,synthetic example record
